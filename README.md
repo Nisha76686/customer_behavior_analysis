@@ -1,78 +1,69 @@
 # customer_shopping_behavior_analysis
 
 Project Overview
-This project demonstrates an end-to-end data analytics workflow — from data loading to insights presentation. It includes data preprocessing, exploratory data analysis (EDA), SQL-based querying, interactive dashboard creation, and final reporting.
+This project analyzes customer shopping behavior using real transactional data to uncover patterns in spending, product preferences, and customer segments.
+The analysis combines Python (EDA & cleaning), SQL (data querying), and Power BI (visualization) to deliver actionable business insights and support data-driven decision-making.
 
-The goal of this project is to extract meaningful insights from raw data and present them in a clear, actionable format for decision-making.
-
-📁 Dataset
-The dataset used in this project contains structured data related to business/customer/sales analysis (you can customize this line based on your dataset).
-It includes features such as:
-Date / Time
-Customer / User details
-Product / Category
-Sales / Revenue / Metrics
-🛠️ Tools & Technologies
-Python (Pandas, NumPy, Matplotlib, Seaborn)
-MySQL (for data querying)
-Power BI (for dashboard visualization)
-Gamma (for presentation creation)
-Jupyter Notebook
-⚙️ Project Steps
-1. Data Loading
-Imported dataset into Python using Pandas
-Initial inspection using .head(), .info(), .describe()
-2. Data Cleaning
-Handled missing values
-Removed duplicates
-Fixed data types
-Standardized column names
-3. Exploratory Data Analysis (EDA)
-Univariate and bivariate analysis
-Identified trends and patterns
-Used visualizations (bar charts, histograms, heatmaps)
-4. SQL Analysis (MySQL)
-Loaded cleaned data into MySQL database
-Wrote SQL queries to:
-Aggregate data (SUM, COUNT, AVG)
-Filter insights (WHERE, GROUP BY)
-Rank and segment data (WINDOW FUNCTIONS)
-5. Dashboard Creation (Power BI)
-Built interactive dashboard
-Added:
-KPIs
-Filters / slicers
-Trend charts
-Category-wise analysis
-6. Reporting & Presentation
-Created a structured report summarizing insights
-Designed a professional presentation using Gamma
-📊 Dashboard
-
-The Power BI dashboard provides:
-
-Key performance indicators (KPIs)
-Sales/metrics trends over time
-Category and region-wise breakdown
-Interactive filters for better analysis
-📈 Results & Insights
-Identified top-performing categories/products
-Discovered customer behavior patterns
-Highlighted trends and seasonal variations
-Provided data-driven recommendations
-🚀 How to Run
-1. Clone the Repository
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
-2. Run Python Analysis
-Open Jupyter Notebook
-Run the EDA and data cleaning scripts
-3. Load Data into MySQL
-Create a database
-Import cleaned dataset
-Run SQL queries provided in the project
-4. Open Power BI Dashboard
-Open .pbix file in Power BI Desktop
-5. View Report & Presentation
-Check the report document
-Open the Gamma presentation file
+📂 Dataset
+Dataset contains 3,900 customer transactions
+Includes 18 columns covering:
+Demographics: Age, Gender, Location, Subscription Status
+Purchase Details: Product, Category, Purchase Amount, Season
+Customer Behavior: Discounts, Review Ratings, Purchase Frequency
+Data Quality:
+Missing values found in Review Rating
+Handled using median imputation (category-wise)
+🧰 Tools & Technologies
+Python (Pandas, NumPy) – Data cleaning & EDA
+Matplotlib, Seaborn – Data visualization
+MySQL / SQL – Data querying & analysis
+Power BI – Interactive dashboard
+Gamma – Presentation creation
+⚙️ Project Workflow
+1. Data Cleaning & Preparation (Python)
+Converted column names to snake_case
+Handled missing values (median imputation)
+Removed inconsistencies
+Created new features:
+age_group
+purchase_frequency_days
+2. Exploratory Data Analysis (EDA)
+Analyzed:
+Revenue distribution
+Customer demographics
+Product category performance
+Identified trends using visualizations
+3. SQL Analysis
+Loaded cleaned dataset into database
+Performed:
+Aggregations (revenue, average spend)
+Customer segmentation queries
+Product performance analysis
+Ranking using window functions
+4. Power BI Dashboard
+Built an interactive dashboard with:
+KPI Cards (Customers, Avg Purchase, Rating)
+Revenue breakdowns
+Category insights
+Filters (Gender, Subscription, Shipping Type)
+5. Reporting & Presentation
+Created a structured business report
+Designed presentation using Gamma for stakeholder communication
+📊 Dashboard Highlights
+👥 3.9K Customers analyzed
+💰 Avg Purchase: ~$59.76
+⭐ Avg Rating: 3.75
+Interactive filters for deep analysis
+📈 Key Insights
+Revenue Insight
+Male customers generated 2x more revenue than female customers
+Customer Segmentation
+80% customers are loyal
+18% are returning
+Only 2% are new customers
+Subscription Insight
+Subscribers and non-subscribers have similar average spending
+Discount Behavior
+839 customers used discounts but still spent above average
+Top Categories
+Clothing, Footwear, Accessories, Outerwear dominate sales
